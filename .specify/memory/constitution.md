@@ -214,7 +214,7 @@ npm run serve        # Preview production build
 - **Trigger**: Push to `main` branch or manual workflow dispatch
 - **Build**: GitHub Actions runs `npm run build`
 - **Deploy**: Built artifacts pushed to `gh-pages` branch
-- **URL**: `https://<username>.github.io/<repo-name>/`
+- **URL**: `https://github.com/Ghaniya08/Physical-and-Humanoid-Book`
 - **Custom Domain**: Optional, configured via CNAME file
 
 ### Deployment Checklist
