@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<robot name="humanoid_arm">
+
+  <!-- Torso (fixed base) -->
+  <link name="torso">
+    <visual>
+      <geometry>
+        <box size="0.3 0.5 0.6"/>
+      </geometry>
+      <material name="gray">
+        <color rgba="0.7 0.7 0.7 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- Upper arm -->
+  <link name="upper_arm">
+    <visual>
+      <geometry>
+        <cylinder length="0.3" radius="0.04"/>
+      </geometry>
+      <origin xyz="0 0 -0.15" rpy="0 0 0"/>
+      <material name="blue">
+        <color rgba="0.2 0.2 0.8 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- Forearm -->
+  <link name="forearm">
+    <visual>
+      <geometry>
+        <cylinder length="0.25" radius="0.035"/>
+      </geometry>
+      <origin xyz="0 0 -0.125" rpy="0 0 0"/>
+      <material name="blue">
+        <color rgba="0.2 0.2 0.8 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- Hand -->
+  <link name="hand">
+    <visual>
+      <geometry>
+        <box size="0.08 0.12 0.04"/>
+      </geometry>
+      <material name="skin">
+        <color rgba="0.9 0.7 0.6 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- Shoulder joint (revolute) -->
+  <joint name="shoulder_joint" type="revolute">
+    <parent link="torso"/>
+    <child link="upper_arm"/>
+    <origin xyz="0.15 0.25 0.2" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-3.14" upper="3.14" effort="100" velocity="2.0"/>
+  </joint>
+
+  <!-- Elbow joint (revolute) -->
+  <joint name="elbow_joint" type="revolute">
+    <parent link="upper_arm"/>
+    <child link="forearm"/>
+    <origin xyz="0 0 -0.3" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="2.5" effort="50" velocity="2.0"/>
+  </joint>
+
+  <!-- Wrist joint (revolute) -->
+  <joint name="wrist_joint" type="revolute">
+    <parent link="forearm"/>
+    <child link="hand"/>
+    <origin xyz="0 0 -0.25" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.57" upper="1.57" effort="20" velocity="2.0"/>
+  </joint>
+
+</robot>

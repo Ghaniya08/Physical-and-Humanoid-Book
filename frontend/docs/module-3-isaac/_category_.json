@@ -1,0 +1,10 @@
+{
+  "position": 3,
+  "label": "Module 3: NVIDIA Isaac Platform",
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Leverage NVIDIA Isaac for photorealistic simulation, perception, and navigation."
+  }
+}

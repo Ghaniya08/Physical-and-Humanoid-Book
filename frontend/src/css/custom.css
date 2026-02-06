@@ -1,0 +1,131 @@
+/**
+ * Custom CSS for Physical AI & Humanoid Robotics Textbook
+ * Purple shade theme — elegant & modern variant
+ */
+
+:root {
+  /* Main purple palette */
+  --ifm-color-primary: #7c3aed;       /* Vivid but classy purple */
+  --ifm-color-primary-dark: #6d28d9;   /* hover / active */
+  --ifm-color-primary-darker: #5b21b6;
+  --ifm-color-primary-darkest: #4c1d95;
+  --ifm-color-primary-light: #8b5cf6;
+  --ifm-color-primary-lighter: #a78bfa;
+  --ifm-color-primary-lightest: #c4b5fd;
+
+  /* Very gentle purple-gray for backgrounds */
+  --ifm-background-color: #f8f5ff;
+  --ifm-background-surface-color: #ffffff;
+
+  /* Typography */
+  --ifm-font-size-base: 17px;
+  --ifm-line-height-base: 1.7;
+  --ifm-heading-font-weight: 600;
+
+  /* Spacing */
+  --ifm-spacing-horizontal: 1.5rem;
+  --ifm-navbar-height: 4rem;
+
+  /* Code blocks */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(125, 58, 237, 0.12);
+
+  /* Subtle purple accents */
+  --ifm-color-emphasis-200: #e9d5ff;
+  --ifm-color-emphasis-300: #d5b4ff;
+}
+
+/* ──────────────────────────────────────────────── */
+/*                Dark mode — deep & luxurious       */
+/* ──────────────────────────────────────────────── */
+[data-theme='dark'] {
+  --ifm-color-primary: #a78bfa;         /* lighter vivid purple for dark mode */
+  --ifm-color-primary-dark: #9f7aea;
+  --ifm-color-primary-darker: #8b5cf6;
+  --ifm-color-primary-darkest: #7c3aed;
+  --ifm-color-primary-light: #c4b5fd;
+  --ifm-color-primary-lighter: #ddd6fe;
+  --ifm-color-primary-lightest: #e9d5ff;
+
+  --ifm-background-color: #0f071f;
+  --ifm-background-surface-color: #150d2b;
+
+  --docusaurus-highlighted-code-line-bg: rgba(167, 139, 250, 0.22);
+
+  --ifm-color-emphasis-200: #331e38;
+  --ifm-color-emphasis-300: #5b21b6;
+}
+
+/* Rest of your original customizations (slightly adjusted contrast) */
+
+.markdown {
+  max-width: 800px;
+}
+
+.markdown > h2 {
+  margin-top: 3rem;
+}
+
+.markdown > h3 {
+  margin-top: 2rem;
+}
+
+.prism-code {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+table {
+  display: table;
+  width: 100%;
+}
+
+.admonition {
+  margin: 1.5rem 0;
+}
+
+.citation-link {
+  text-decoration: none;
+  color: var(--ifm-color-primary);
+  font-weight: 500;
+}
+
+.citation-link:hover {
+  text-decoration: underline;
+}
+
+.bibliography {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--ifm-color-emphasis-300);
+}
+
+.bibliography h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.bibliography ol {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  padding-left: 2rem;
+}
+
+.bibliography li {
+  margin-bottom: 1rem;
+}
+
+.back-ref {
+  text-decoration: none;
+  color: var(--ifm-color-primary);
+  margin-right: 0.5rem;
+  font-weight: bold;
+}
+
+.back-ref:hover {
+  text-decoration: underline;
+}
+
+[data-theme='dark'] .bibliography {
+  border-top-color: var(--ifm-color-emphasis-200);
+}

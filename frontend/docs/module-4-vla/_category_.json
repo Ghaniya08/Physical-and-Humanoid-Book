@@ -1,0 +1,10 @@
+{
+  "position": 4,
+  "label": "Module 4: Vision-Language-Action Systems",
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Build end-to-end autonomous systems integrating voice, vision, and action."
+  }
+}

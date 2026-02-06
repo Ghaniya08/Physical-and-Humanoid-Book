@@ -1,0 +1,10 @@
+{
+  "position": 1,
+  "label": "Module 1: ROS 2 Fundamentals",
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn the foundational concepts of ROS 2 for building robotic applications."
+  }
+}
